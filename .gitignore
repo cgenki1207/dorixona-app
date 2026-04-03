@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Database (har kompyuterda o'zining bazasi bo'ladi)
+db/
+*.db
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Logs
+*.log
+server.log
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
